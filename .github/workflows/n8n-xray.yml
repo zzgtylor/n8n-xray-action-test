@@ -16,7 +16,7 @@ jobs:
       - name: Run n8n-xray
         id: xray
         continue-on-error: true
-        uses: zzgtylor/n8n-xray@v2.0.0
+        uses: zzgtylor/n8n-xray@v2.0.2
         with:
           workflow_glob: 'workflows'
           base_ref: ${{ github.event.pull_request.base.sha }}
